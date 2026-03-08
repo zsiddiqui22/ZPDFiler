@@ -1,0 +1,48 @@
+import type { ToolConfig } from '@/types';
+
+export const seoTools: ToolConfig[] = [
+  {
+    id: 'seo-meta-generator',
+    name: 'Meta Tag Generator',
+    description: 'Generate optimized meta tags for your pages',
+    icon: 'Code',
+    category: 'seo',
+    path: '/tools/seo/meta-generator',
+    requiredPlan: 'free',
+    usageLimit: { free: 10, pro: 100, enterprise: -1 },
+    features: ['Title optimization', 'Description generator', 'Open Graph tags'],
+  },
+  {
+    id: 'seo-keyword-analyzer',
+    name: 'Keyword Analyzer',
+    description: 'Analyze keywords and find opportunities',
+    icon: 'Search',
+    category: 'seo',
+    path: '/tools/seo/keyword-analyzer',
+    requiredPlan: 'pro',
+    usageLimit: { free: 0, pro: 50, enterprise: -1 },
+    features: ['Keyword difficulty', 'Search volume', 'Competitor analysis'],
+  },
+  {
+    id: 'seo-site-audit',
+    name: 'Site Audit',
+    description: 'Comprehensive SEO audit for your website',
+    icon: 'ClipboardCheck',
+    category: 'seo',
+    path: '/tools/seo/site-audit',
+    requiredPlan: 'pro',
+    usageLimit: { free: 0, pro: 10, enterprise: -1 },
+    features: ['Technical SEO check', 'Content analysis', 'Performance audit'],
+  },
+  {
+    id: 'seo-backlink-checker',
+    name: 'Backlink Checker',
+    description: 'Analyze your backlink profile',
+    icon: 'Link',
+    category: 'seo',
+    path: '/tools/seo/backlink-checker',
+    requiredPlan: 'enterprise',
+    usageLimit: { free: 0, pro: 0, enterprise: 50 },
+    features: ['Domain authority', 'Toxic links', 'Competitor backlinks'],
+  },
+];

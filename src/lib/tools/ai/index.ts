@@ -1,0 +1,48 @@
+import type { ToolConfig } from '@/types';
+
+export const aiTools: ToolConfig[] = [
+  {
+    id: 'ai-text-generator',
+    name: 'AI Text Generator',
+    description: 'Generate content with AI assistance',
+    icon: 'Sparkles',
+    category: 'ai',
+    path: '/tools/ai/text-generator',
+    requiredPlan: 'pro',
+    usageLimit: { free: 0, pro: 50, enterprise: -1 },
+    features: ['Multiple tones', 'SEO optimization', 'Multi-language'],
+  },
+  {
+    id: 'ai-summarizer',
+    name: 'AI Summarizer',
+    description: 'Summarize long documents instantly',
+    icon: 'FileText',
+    category: 'ai',
+    path: '/tools/ai/summarizer',
+    requiredPlan: 'pro',
+    usageLimit: { free: 0, pro: 30, enterprise: -1 },
+    features: ['Key points extraction', 'Custom length', 'Bullet points'],
+  },
+  {
+    id: 'ai-translator',
+    name: 'AI Translator',
+    description: 'Translate documents with AI accuracy',
+    icon: 'Languages',
+    category: 'ai',
+    path: '/tools/ai/translator',
+    requiredPlan: 'pro',
+    usageLimit: { free: 0, pro: 30, enterprise: -1 },
+    features: ['100+ languages', 'Context-aware', 'Document translation'],
+  },
+  {
+    id: 'ai-image-generator',
+    name: 'AI Image Generator',
+    description: 'Create images from text descriptions',
+    icon: 'ImagePlus',
+    category: 'ai',
+    path: '/tools/ai/image-generator',
+    requiredPlan: 'enterprise',
+    usageLimit: { free: 0, pro: 0, enterprise: 100 },
+    features: ['High resolution', 'Multiple styles', 'Commercial use'],
+  },
+];
